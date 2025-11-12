@@ -1,0 +1,6 @@
+{
+  "best_model": "linear_regression",
+  "lr_rmse": 21126.239525591034,
+  "rf_rmse": 22218.299391317414,
+  "n_samples": 2000
+}
